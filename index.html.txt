@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathology Practical Flashcards - Full Study Guide</title>
+    <style>
+        :root { --primary: #2c3e50; --secondary: #c0392b; --bg: #ecf0f1; --white: #ffffff; }
+        body { font-family: 'Segoe UI', sans-serif; background-color: var(--bg); display: flex; flex-direction: column; align-items: center; padding: 20px; }
+        h1 { color: var(--primary); text-align: center; margin-bottom: 5px; }
+        .instruction { color: #7f8c8d; margin-bottom: 30px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; width: 100%; max-width: 1200px; }
+        .card-container { height: 450px; perspective: 1000px; cursor: pointer; }
+        .card { position: relative; width: 100%; height: 100%; transition: transform 0.6s; transform-style: preserve-3d; }
+        .card.flipped { transform: rotateY(180deg); }
+        .front, .back { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); padding: 20px; display: flex; flex-direction: column; box-sizing: border-box; background: var(--white); }
+        .back { transform: rotateY(180deg); overflow-y: auto; border: 3px solid var(--secondary); }
+        .front img { width: 100%; height: 85%; object-fit: contain; border-radius: 10px; }
+        .front .title { margin-top: 15px; font-weight: bold; color: var(--primary); text-align: center; }
+        h2 { color: var(--secondary); font-size: 1.1rem; margin-top: 0; border-bottom: 2px solid #eee; padding-bottom: 8px; }
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 10px; font-size: 0.9rem; line-height: 1.4; color: #333; }
+        li strong { color: var(--primary); margin-right: 5px; }
+        .gross-tag { background: #27ae60; color: white; padding: 2px 8px; border-radius: 5px; font-size: 0.7rem; float: right; }
+    </style>
+</head>
+<body>
+
+    <h1>Pathology Practical - All Slides</h1>
+    <p class="instruction">Tap any card to reveal Diagnosis and Details</p>
+
+    <div class="grid">
+        <div class="card-container" onclick="this.querySelector('.card').classList.toggle('flipped')">
+            <div class="card">
+                <div class="front">
+                    <img src="https://pathology-practical-images.pages.dev/p2_1.jpg" alt="Slide 1">
+                    <div class="title">Microscopic Image #1</div>
+                </div>
+                <div class="back">
+                    [span_0](start_span)<h2>Diagnose: Acute Diffuse Glomerulonephritis[span_0](end_span)</h2>
+                    <ul>
+                        [span_1](start_span)<li><strong>1:</strong> Enlarged glomerulus, hypercellular with poorly defined capillaries.[span_1](end_span)</li>
+                        [span_2](start_span)<li><strong>2:</strong> Proliferation of epithelial, endothelial, and mesangial cells; infiltration of neutrophils and macrophages.[span_2](end_span)</li>
+                        [span_3](start_span)<li><strong>3:</strong> Renal tubules showing intraluminal casts.[span_3](end_span)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-container" onclick="this.querySelector('.card').classList.toggle('flipped')">
+            <div class="card">
+                <div class="front">
+                    <img src="https://pathology-practical-images.pages.dev/p2_2.jpg" alt="Slide 2">
+                    <div class="title">Microscopic Image #2</div>
+                </div>
+                <div class="back">
+                    [span_4](start_span)<h2>Diagnose: Rapidly Progressive Glomerulonephritis[span_4](end_span)</h2>
+                    <ul>
+                        [span_5](start_span)<li><strong>1:</strong> Epithelial crescent.[span_5](end_span)</li>
+                        [span_6](start_span)<li><strong>2:</strong> Compressed and distorted glomerular capillaries.[span_6](end_span)</li>
+                        [span_7](start_span)<li><strong>3:</strong> Edematous stroma.[span_7](end_span)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-container" onclick="this.querySelector('.card').classList.toggle('flipped')">
+            <div class="card">
+                <div class="front">
+                    <img src="https://pathology-practical-images.pages.dev/p2_3.jpg" alt="Slide 3">
+                    <div class="title">Microscopic Image #3</div>
+                </div>
+                <div class="back">
+                    [span_8](start_span)<h2>Diagnose: Chronic Glomerulonephritis[span_8](end_span)</h2>
+                    <ul>
+                        [span_9](start_span)<li><strong>1:</strong> Global glomerulosclerosis.[span_9](end_span)</li>
+                        [span_10](start_span)<li><strong>2:</strong> Tubular thyroidization.[span_10](end_span)</li>
+                        [span_11](start_span)<li><strong>3:</strong> Arteriolosclerosis.[span_11](end_span)</li>
+                        [span_12](start_span)<li><strong>4:</strong> Interstitial chronic inflammatory cells.[span_12](end_span)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-container" onclick="this.querySelector('.card').classList.toggle('flipped')">
+            <div class="card">
+                <div class="front">
+                    <img src="https://pathology-practical-images.pages.dev/p4_1.jpg" alt="Bladder">
+                    <div class="title">Chronic Bilharzial Cystitis</div>
+                </div>
+                <div class="back">
+                    [span_13](start_span)<h2>Diagnose: Chronic Bilharzial Cystitis[span_13](end_span)</h2>
+                    <ul>
+                        [span_14](start_span)<li><strong>1:</strong> Urothelium with ulceration and squamous metaplasia.[span_14](end_span)</li>
+                        [span_15](start_span)<li><strong>2:</strong> Dead and calcified bilharzial ova.[span_15](end_span)</li>
+                        [span_16](start_span)<li><strong>3:</strong> Chronic inflammatory cells infiltrating the fibrosed corium.[span_16](end_span)</li>
+                        [span_17](start_span)<li><strong>4:</strong> Brun's nests.[span_17](end_span)</li>
+                        [span_18](start_span)<li><strong>5:</strong> Cystitis cystica.[span_18](end_span)</li>
+                        [span_19](start_span)<li><strong>6:</strong> Cystitis glandularis.[span_19](end_span)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-container" onclick="this.querySelector('.card').classList.toggle('flipped')">
+            <div class="card">
+                <div class="front">
+                    <img src="https://pathology-practical-images.pages.dev/p11.jpg" alt="Stones">
+                    <div class="title">Urinary Stones <span class="gross-tag">GROSS</span></div>
+                </div>
+                <div class="back">
+                    [span_20](start_span)<h2>Renal Stones Classification[span_20](end_span)</h2>
+                    <ul>
+                        [span_21](start_span)<li><strong>A:</strong> Calcium oxalate stone: Hard, spiny, brownish surface due to hemorrhage.[span_21](end_span)</li>
+                        [span_22](start_span)<li><strong>C:</strong> Cystine stones: Soft waxy, yellowish green.[span_22](end_span)</li>
+                        [span_23](start_span)<li><strong>D:</strong> Uric acid stones: Small rounded, smooth brownish with laminated cut section.[span_23](end_span)</li>
+                        [span_24](start_span)<li><strong>G:</strong> Stag horn stone: Huge renal stone filling pelvis and calyces with hemorrhage.[span_24](end_span)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-container" onclick="this.querySelector('.card').classList.toggle('flipped')">
+            <div class="card">
+                <div class="front">
+                    <img src="https://pathology-practical-images.pages.dev/p13.jpg" alt="PKD">
+                    <div class="title">Polycystic Kidney Disease <span class="gross-tag">GROSS</span></div>
+                </div>
+                <div class="back">
+                    [span_25](start_span)<h2>Diagnose: Polycystic kidney Disease[span_25](end_span)</h2>
+                    <ul>
+                        [span_26](start_span)<li><strong>Description:</strong> Enlarged kidney containing multiple variable-sized cysts.[span_26](end_span)</li>
+                        [span_27](start_span)<li><strong>Cyst Fluid:</strong> Contains clear urine or brownish hemorrhage fluid.[span_27](end_span)</li>
+                        [span_28](start_span)<li><strong>Lining:</strong> Smooth epithelium, not communicating with the renal pelvis.[span_28](end_span)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-container" onclick="this.querySelector('.card').classList.toggle('flipped')">
+            <div class="card">
+                <div class="front">
+                    <img src="https://pathology-practical-images.pages.dev/p14_1.jpg" alt="Pyonephrosis">
+                    <div class="title">Pyonephrosis <span class="gross-tag">GROSS</span></div>
+                </div>
+                <div class="back">
+                    [span_29](start_span)<h2>Diagnose: Pyonephrosis ± papillomas[span_29](end_span)</h2>
+                    <ul>
+                        [span_30](start_span)<li><strong>1:</strong> Pelvi-calyceal system is dilated and inflamed.[span_30](end_span)</li>
+                        [span_31](start_span)<li><strong>2:</strong> Cavities communicate with each other and pelvis.[span_31](end_span)</li>
+                        [span_32](start_span)<li><strong>3:</strong> Renal parenchyma reduced (pressure atrophy).[span_32](end_span)</li>
+                        [span_33](start_span)<li><strong>4:</strong> Dirty brownish inflamed mucosa.[span_33](end_span)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-container" onclick="this.querySelector('.card').classList.toggle('flipped')">
+            <div class="card">
+                <div class="front">
+                    <img src="https://pathology-practical-images.pages.dev/p17.jpg" alt="RCC Gross">
+                    <div class="title">Renal Cell Carcinoma <span class="gross-tag">GROSS</span></div>
+                </div>
+                <div class="back">
+                    [span_34](start_span)<h2>Diagnose: Renal cell carcinoma[span_34](end_span)</h2>
+                    <ul>
+                        [span_35](start_span)<li><strong>1:</strong> Large tumor mass with yellowish cut surface.[span_35](end_span)</li>
+                        [span_36](start_span)<li><strong>2:</strong> Fibrous septa dividing tumor into irregular compartments.[span_36](end_span)</li>
+                        [span_37](start_span)<li><strong>3:</strong> False capsule separating tumor from kidney.[span_37](end_span)</li>
+                        [span_38](start_span)<li><strong>4:</strong> Compressed renal tissue rim (crescent).[span_38](end_span)</li>
+                        [span_39](start_span)<li><strong>5:</strong> Areas of hemorrhage, necrosis, and cystification.[span_39](end_span)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-container" onclick="this.querySelector('.card').classList.toggle('flipped')">
+            <div class="card">
+                <div class="front">
+                    <img src="https://pathology-practical-images.pages.dev/p25_2.jpg" alt="Prostate">
+                    <div class="title">Prostatic Hyperplasia <span class="gross-tag">GROSS</span></div>
+                </div>
+                <div class="back">
+                    [span_40](start_span)<h2>Diagnose: Prostatic Hyperplasia[span_40](end_span)</h2>
+                    <ul>
+                        [span_41](start_span)<li><strong>1:</strong> Enlarged prostate.[span_41](end_span)</li>
+                        [span_42](start_span)<li><strong>2:</strong> Cystitis.[span_42](end_span)</li>
+                        [span_43](start_span)<li><strong>3:</strong> Stone.[span_43](end_span)</li>
+                        [span_44](start_span)<li><strong>4:</strong> Diverticuli.[span_44](end_span)</li>
+                        [span_45](start_span)<li><strong>5:</strong> Hypertrophic wall.[span_45](end_span)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
